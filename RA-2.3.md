@@ -1,6 +1,6 @@
 # Actividad de Refuerzo 2.3
 ## Proyecto de Monitoreo de Niveles de Tanques Químicos  
-**Simulación, Validación y Documentación en CODESYS y OpenPLC**
+**Simulación, Validación y Documentación en CODESYS, OpenPLC y Arduino**
 
 ---
 
@@ -8,6 +8,7 @@
 - [Descripción General](#descripción-general)
 - [Objetivos del Proyecto](#objetivos-del-proyecto)
 - [Arquitectura de la Solución](#arquitectura-de-la-solución)
+- [Task 0 – Lógica combinatoria](#task-0--lógica-combinatoria)
 - [Task 1 – HMI en CODESYS](#task-1--hmi-en-codesys)
 - [Task 2 – Validación con OpenPLC y Hardware Real](#task-2--validación-con-openplc-y-hardware-real)
 - [Task 3 – Documentación en Wiki](#task-3--documentación-en-wiki)
@@ -49,18 +50,65 @@ El sistema se basa en:
 
 ---
 
+## Task 0 – Lógica combinatoria
+### Descripción
+Se diseñó la lógica combinatoria que rige el sistema por medio de la página [32x8.com](http://www.32x8.com/index.html).
+La página provee los siguientes elementos:
+- Mapa de Karnaugh.  
+- Identificación de grupos.  
+- Expresión de la ecuación booleana.
+- Como sería el circuito con las respectivas compuertas lógicas.
+- Tabla de verdad
+
+### Pasos Realizados
+1. Introducir 1 a 1 los casos requeridos en la simulación en la página para obtener los circuitos.  
+2. Verificar los resultados.  
+3. Tener listo los resultados para pasarlos a Ladder para utilizarlo en CODESYS y OpenPLC.
+
+<p align="center"> 
+<img width="341" height="483" alt="Imagen 1. Circuito y tabla de verdad de H2 (El tanque se encuentra en un nivel de llenado adecuado)." src="https://github.com/user-attachments/assets/69ef4682-5bf9-41e0-a72d-7bdad70a7535" />
+</p>
+<p align="center">  
+<em>Imagen 1. Circuito y tabla de verdad de H2 (El tanque se encuentra en un nivel de llenado adecuado).</em>
+</p>  
+
+<p align="center"> 
+<img width="328" height="476" alt="Imagen 2. Circuito y tabla de verdad de H2 (El tanque se encuentra en un nivel de llenado bajo)." src="https://github.com/user-attachments/assets/403bed73-614e-4469-afc4-6c0bd57e79f9" />
+<p align="center">  
+<em>Imagen 2. Circuito y tabla de verdad de H2 (El tanque se encuentra en un nivel de llenado bajo).</em>
+</p>  
+
+<p align="center"> 
+<img width="317" height="469" alt="Imagen 3. Circuito y tabla de verdad de H3 (El tanque se encuentra en un nivel de llenado muy alto)." src="https://github.com/user-attachments/assets/f7a19f33-8c8c-40fd-86eb-c816b48a4bac" />
+<p align="center">  
+<em>Imagen 3. Circuito y tabla de verdad de H3 (El tanque se encuentra en un nivel de llenado muy alto).</em>
+</p>  
+
+<p align="center"> 
+<img width="320" height="467" alt="Imagen 4. Circuito y tabla de verdad de H4 (El tanque se encuentra en un nivel de llenado completamente vacío)." src="https://github.com/user-attachments/assets/f496385e-37d8-45b8-8d29-7d6da5703d6e" />
+<p align="center">  
+<em>Imagen 4. Circuito y tabla de verdad de H4 (El tanque se encuentra en un nivel de llenado completamente vacío).</em>
+</p>  
+
+<p align="center"> 
+<img width="475" height="615" alt="Imagen 5. Circuito y tabla de verdad de H5 (El tanque se encuentra en un nivel de error)." src="https://github.com/user-attachments/assets/47a9ed59-4a5f-4568-836d-6d193a585160" />
+<p align="center">  
+<em>Imagen 5. Circuito y tabla de verdad de H5 (El tanque se encuentra en un nivel de error).</em>
+</p>  
+
+---
+
 ## Task 1 – HMI en CODESYS
 ### Descripción
 Se diseñó un **Human-Machine Interface (HMI)** en CODESYS para simular el proceso de monitoreo.  
 El HMI incluye:
 - Representación gráfica de una simplificación del sistema de un tanque.  
 - Indicadores visuales para cada nivel posible en el que pueden estar los líquidos químicos.  
-- Botones de prueba para activar desactivar las señales de nivel.
+- Botones de prueba para activar y desactivar las señales de nivel.
 
-### Pasos Realizados
-1. Investigación del funcionamiento de los HMIs en entornos industriales.  
-2. Creación de la interfaz en CODESYS con variables de entrada y salida.  
-3. Implementación de la lógica combinacional en lenguaje Ladder para controlar los indicadores.
+### Pasos Realizados 
+1. Creación de la interfaz en CODESYS con variables de entrada y salida.  
+2. Implementación de la lógica combinacional en lenguaje Ladder para controlar los indicadores.
 
 <p align="center">
 <img width="1286" height="419" alt="Imagen 1. Diagrama Ladder implementado en CODESYS." src="https://github.com/user-attachments/assets/e5f7e030-67a9-488b-bc77-06693ce66446" />  
@@ -158,7 +206,7 @@ Se elaboró un video de 10 minutos mostrando:
 | DIP-switch de 4 posiciones | 1 |
 | Resistencias 10 kΩ (pull-down) | 3 |
 | LEDs (rojo/armarillo/verde) | 5 |
-| Resistencias 220 Ω | 5 |
+| Resistencias 220-330 Ω | 5 |
 | Jumpers macho-macho | Varios |
 | Cable USB | 1 |
 
