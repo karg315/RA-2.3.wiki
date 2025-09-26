@@ -111,17 +111,17 @@ El HMI incluye:
 2. Implementación de la lógica combinacional en lenguaje Ladder para controlar los indicadores.
 
 <p align="center">
-<img width="1286" height="419" alt="Imagen 1. Diagrama Ladder implementado en CODESYS." src="https://github.com/user-attachments/assets/e5f7e030-67a9-488b-bc77-06693ce66446" />  
+<img width="1286" height="419" alt="Imagen 6. Diagrama Ladder implementado en CODESYS." src="https://github.com/user-attachments/assets/e5f7e030-67a9-488b-bc77-06693ce66446" />  
 </p>
 <p align="center">  
-<em>Imagen 1. Diagrama Ladder implementado en CODESYS.</em>
+<em>Imagen 6. Diagrama Ladder implementado en CODESYS.</em>
 </p>  
 
 <p align="center">
-  <img width="880" height="440" alt="Imagen 2. HMI implementado en CODESYS." src="https://github.com/user-attachments/assets/62a97e31-d13d-4aea-9486-80920684d7be" />
+  <img width="880" height="440" alt="Imagen 7. HMI implementado en CODESYS." src="https://github.com/user-attachments/assets/62a97e31-d13d-4aea-9486-80920684d7be" />
 </p>
 <p align="center">
-  <em>Imagen 2. HMI implementado en CODESYS.</em>
+  <em>Imagen 7. HMI implementado en CODESYS.</em>
 </p>
 
 ---
@@ -149,31 +149,38 @@ Una vez completada la simulación, se procedió a validar el sistema en hardware
 3. Pruebas de activación y desactivación de DIP-switches verificando el encendido de los LEDs.  
 
 <p align="center">
-<img width="698" height="202" alt="Captura de pantalla 2025-09-25 225253" src="https://github.com/user-attachments/assets/b649f00c-754b-428a-b17c-96ad0b0b704a" />  
+<img width="698" height="202" alt="Imagen 8. Esquema Ladder implementado en OpenPLC." src="https://github.com/user-attachments/assets/b649f00c-754b-428a-b17c-96ad0b0b704a" />  
 </p>
 <p align="center">
-  <em>Imagen 3. Esquema Ladder implementado en OpenPLC.</em>
-</p>
-
-<p align="center">
-<img width="792" height="212" alt="image" src="https://github.com/user-attachments/assets/3aefb763-2464-4cd2-85cc-daecb13ddd24" />  
-</p>
-<p align="center">
-  <em>Imagen 4. Variables implementadas en OpenPLC.</em>
+  <em>Imagen 8. Esquema Ladder implementado en OpenPLC.</em>
 </p>
 
 <p align="center">
-<img width="1920" max-width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ec0d1d92-b62c-43b2-aca1-2e478f812da3" />  
+<img width="792" height="212" alt="Imagen 9. Variables implementadas en OpenPLC." src="https://github.com/user-attachments/assets/3aefb763-2464-4cd2-85cc-daecb13ddd24" />  
 </p>
 <p align="center">
-  <em>Imagen 5. Vista #1 del circuito con Arduino Uno R3.</em>
+  <em>Imagen 9. Variables implementadas en OpenPLC.</em>
 </p>
 
 <p align="center">
-<img width="1920" max-width="100%" height="auto" src="https://github.com/user-attachments/assets/4aa3c3b5-eeb9-400b-b716-6773c2e8f874" />  
+<img width="738" height="335" alt="Imagen 10. Esquema del cableado a realizarse en físico. (Esquema realizado en Tinkercad)." src="https://github.com/user-attachments/assets/bce15d4d-2704-4887-b358-4f29dfeea06a" />
 </p>
 <p align="center">
-  <em>Imagen 6. Vista #2 del circuito con Arduino Uno R3.</em>
+  <em>Imagen 10. Esquema del cableado a realizarse en físico. (Esquema realizado en Tinkercad).</em>
+</p>
+
+<p align="center">
+<img width="1920" max-width="100%" height="auto" alt="Imagen 11. Vista #1 del circuito con Arduino Uno R3." src="https://github.com/user-attachments/assets/ec0d1d92-b62c-43b2-aca1-2e478f812da3" />  
+</p>
+<p align="center">
+  <em>Imagen 11. Vista #1 del circuito con Arduino Uno R3.</em>
+</p>
+
+<p align="center">
+<img width="1920" max-width="100%" height="auto" alt="Imagen 12. Vista #2 del circuito con Arduino Uno R3." src="https://github.com/user-attachments/assets/4aa3c3b5-eeb9-400b-b716-6773c2e8f874" />  
+</p>
+<p align="center">
+  <em>Imagen 12. Vista #2 del circuito con Arduino Uno R3.</em>
 </p>
 
 
@@ -217,11 +224,11 @@ Se elaboró un video de 10 minutos mostrando:
 - La documentación en formato Wiki facilita la reproducibilidad del proyecto.  
 - Se comprobó la importancia de una correcta asignación de pines y resistencias para evitar falsas lecturas.
 - Verificar con calma los mensajes de error al intentar compilar el código, a veces solo es necesario descargar una librería y copiarla a la ruta en la que OpenPLC intenta compilar el código.
-- Es un martirio tener el trabajo dividido en dos computadores por que cada programa tiene su forma de guardar los archivos, y rutas diferentes, por eso solo se utilizó el portátil para poder compilar el código en Arduino y el de escritorio para todo lo demás.
+- Es un martirio tener el trabajo dividido en dos computadores por que cada programa tiene su forma de guardar los archivos, y rutas diferentes, por eso, al final solo se utilizó el portátil para poder compilar el código en Arduino y el de escritorio para todo lo demás.
 
 ---
 
 ## Referencias
 - [Direccionamiento Físico de OpenPLC](https://autonomylogic.com/docs/2-4-physical-addressing/)
-
+- [Esquemas y tablas de verdad de 32x8.com](http://www.32x8.com/index.html)
 ---
