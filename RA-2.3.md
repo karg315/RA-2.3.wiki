@@ -91,6 +91,9 @@ Una vez completada la simulación, se procedió a validar el sistema en hardware
 
 <img width="698" height="202" alt="Captura de pantalla 2025-09-25 225253" src="https://github.com/user-attachments/assets/b649f00c-754b-428a-b17c-96ad0b0b704a" />  
 <img width="792" height="212" alt="image" src="https://github.com/user-attachments/assets/3aefb763-2464-4cd2-85cc-daecb13ddd24" />  
+<img width="4096" height="2304" alt="image" src="https://github.com/user-attachments/assets/ec0d1d92-b62c-43b2-aca1-2e478f812da3" />  
+<img width="3738" height="1994" alt="image" src="https://github.com/user-attachments/assets/4aa3c3b5-eeb9-400b-b716-6773c2e8f874" />  
+
 
 ---
 
