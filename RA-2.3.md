@@ -62,8 +62,8 @@ El HMI incluye:
 2. Creación de la interfaz en CODESYS con variables de entrada y salida.  
 3. Implementación de la lógica combinacional en lenguaje Ladder para controlar los indicadores.
 
-![alt](url)  
-![alt](url)  
+<img width="1286" height="419" alt="Captura de pantalla 2025-09-25 224419" src="https://github.com/user-attachments/assets/e5f7e030-67a9-488b-bc77-06693ce66446" />  
+<img width="590" height="293" alt="Captura de pantalla 2025-09-25 224427" src="https://github.com/user-attachments/assets/62a97e31-d13d-4aea-9486-80920684d7be" />  
 
 ---
 
@@ -89,8 +89,8 @@ Una vez completada la simulación, se procedió a validar el sistema en hardware
 2. Carga del firmware en el Arduino.  
 3. Pruebas de activación y desactivación de DIP-switches verificando el encendido de los LEDs.  
 
-![alt](url)  
-![alt](url)  
+<img width="698" height="202" alt="Captura de pantalla 2025-09-25 225253" src="https://github.com/user-attachments/assets/b649f00c-754b-428a-b17c-96ad0b0b704a" />  
+<img width="792" height="212" alt="image" src="https://github.com/user-attachments/assets/3aefb763-2464-4cd2-85cc-daecb13ddd24" />  
 
 ---
 
