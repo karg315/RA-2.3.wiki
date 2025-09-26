@@ -134,6 +134,8 @@ Se elaboró un video de 10 minutos mostrando:
 - La integración de CODESYS con OpenPLC permite desarrollar y validar proyectos de automatización industrial de bajo costo.  
 - La documentación en formato Wiki facilita la reproducibilidad del proyecto.  
 - Se comprobó la importancia de una correcta asignación de pines y resistencias para evitar falsas lecturas.
+- Verificar con calma los mensajes de error al intentar compilar el código, a veces solo es necesario descargar una librería y copiarla a la ruta en la que OpenPLC intenta compilar el código.
+- Es un martirio tener el trabajo dividido en dos computadores por que cada programa tiene su forma de guardar los archivos, y rutas diferentes, por eso solo se utilizó el portátil para poder compilar el código en Arduino y el de escritorio para todo lo demás.
 
 ---
 
