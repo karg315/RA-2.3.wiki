@@ -4,7 +4,7 @@
 
 ---
 
-## 📑 Índice
+## Índice
 - [Descripción General](#descripción-general)
 - [Objetivos del Proyecto](#objetivos-del-proyecto)
 - [Arquitectura de la Solución](#arquitectura-de-la-solución)
